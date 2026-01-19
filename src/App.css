@@ -32,7 +32,17 @@
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
+}
+
+/* Estilo para hacer el carrusel más pequeño */
+.carousel-image {
+  width: 100%;
+  /* Ocupa todo el ancho */
+  height: auto;
+  /* La altura se ajusta para mantener la proporción original */
+  border-radius: 8px;
 }
